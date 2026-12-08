@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Jupyter / OS clutter
+.ipynb_checkpoints/
+.DS_Store
+
+# Raw data (uncomment if you commit the zip instead of the csv)
+# data/vehicles.csv
+
+# Local environment
+.venv/
